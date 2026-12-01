@@ -10,7 +10,7 @@
 
 ```bash
 mkdir -p build
-nvcc -O2 vector_add.cu -o build/vector_add
+nvcc -O2 -arch=sm_120 vector_add.cu -o build/vector_add
 ./build/vector_add
 ```
 
@@ -20,7 +20,7 @@ nvcc -O2 vector_add.cu -o build/vector_add
 
 ```bash
 mkdir -p build
-nvcc -O2 vector_add_bench.cu -o build/vector_add_bench
+nvcc -O2 -arch=sm_120 vector_add_bench.cu -o build/vector_add_bench
 ./build/vector_add_bench
 ```
 
